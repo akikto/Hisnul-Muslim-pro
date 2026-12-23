@@ -1,0 +1,44 @@
+{
+  "id": "/Hisnul-Muslim-pro/",
+  "name": "Hisnul Muslim Pro",
+  "short_name": "Hisnul Muslim Pro",
+  "description": "অফলাইন বাংলা দোয়া, যিকির, নামাজের সময়, ডিজিটাল তাসবিহ ও OpenDua ক্বারীর তিলাওয়াতসহ Hisnul Muslim Pro অ্যাপ।",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#faf6ec",
+  "theme_color": "#065f46",
+  "lang": "bn",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": [
+    "books",
+    "education",
+    "lifestyle"
+  ]
+}
