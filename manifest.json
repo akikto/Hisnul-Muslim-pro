@@ -1,8 +1,8 @@
 {
   "id": "/Hisnul-Muslim-pro/",
-  "name": "Hisnul Muslim Pro",
-  "short_name": "Hisnul Muslim Pro",
-  "description": "অফলাইন বাংলা দোয়া, যিকির, নামাজের সময়, ডিজিটাল তাসবিহ ও OpenDua ক্বারীর তিলাওয়াতসহ Hisnul Muslim Pro অ্যাপ।",
+  "name": "হিসনুল মুসলিম pro",
+  "short_name": "হিসনুল মুসলিম pro",
+  "description": "অফলাইন বাংলা দোয়া, যিকির, নামাজের সময়, ডিজিটাল তাসবিহ ও OpenDua ক্বারীর তিলাওয়াতসহ হিসনুল মুসলিম pro অ্যাপ।",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

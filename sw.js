@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hmbn-app-v5';
+const CACHE_NAME = 'hmbn-app-v6';
 const AUDIO_CACHE = 'hmbn-audio-v1';
 const CORE_ASSETS = [
   './',

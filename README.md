@@ -1,4 +1,4 @@
-# Hisnul Muslim Pro
+# হিসনুল মুসলিম pro
 
 Daily duas and dhikr from the Quran and Sunnah, with Arabic text and Bengali translation, prayer times, digital tasbih and recitation audio. A single-page PWA packaged for Android with PWABuilder.
 
